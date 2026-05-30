@@ -5,236 +5,279 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Felix Hallmann | Portfolio</title>
     <meta name="description" content="Felix Hallmann - Software Engineer. UC Irvine BIM + Statistics. Microsoft SWE Intern. Projects in AI automation, large system design, and full-stack development.">
+    <link rel="canonical" href="https://felix-hallmann.netlify.app/">
+    <!-- Open Graph -->
     <meta property="og:title" content="Felix Hallmann | Portfolio">
     <meta property="og:description" content="Software Engineer at Microsoft. UC Irvine. Building AI systems, search engines, and full-stack applications.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://felix-hallmann.netlify.app/">
+    <meta property="og:image" content="https://felix-hallmann.netlify.app/assets/og-image.png">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Felix Hallmann | Portfolio">
+    <meta name="twitter:description" content="Software Engineer at Microsoft. UC Irvine. Building AI systems, search engines, and full-stack applications.">
+    <meta name="twitter:image" content="https://felix-hallmann.netlify.app/assets/og-image.png">
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Felix Hallmann",
+        "url": "https://felix-hallmann.netlify.app",
+        "jobTitle": "Software Engineer",
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "University of California, Irvine"
+        },
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Microsoft"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/felix-hallmann-344124213",
+            "https://github.com/FelixHAUD"
+        ]
+    }
+    </script>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="mediaqueries.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body>
-    <nav id="desktop-nav">
+    <a href="#main-content" class="skip-to-content">Skip to main content</a>
+    <nav id="desktop-nav" aria-label="Primary navigation">
         <div class="logo">Felix Hallmann</div>
         <div>
-            <ul class = "nav-links">
-                <li><a href = "#about">About</a></li>
-                <li><a href = "#experience">Experience</a></li>
-                <li><a href = "#projects">Projects</a></li>
-                <li><a href = "#contact">Contact</a></li>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
-    <nav id="hamburger-nav">
+    <nav id="hamburger-nav" aria-label="Primary navigation">
         <div class="logo">Felix Hallmann</div>
         <div class="hamburger-menu">
-            <div class="hamburger-icon" onclick="toggleMenu()">
+            <button class="hamburger-icon" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
-            <div class="menu-links">
-                <li><a href = "#about" onclick="toggleMenu()">About</a></li>
-                <li><a href = "#experience" onclick="toggleMenu()">Experience</a></li>
-                <li><a href = "#projects" onclick="toggleMenu()">Projects</a></li>
-                <li><a href = "#contact" onclick="toggleMenu()">Contact</a></li>
-            </div>
+            </button>
+            <ul class="menu-links" id="mobile-menu" role="list">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </div>
     </nav>
+    <main id="main-content">
     <section id="profile">
         <div class="section__pic-container">
-            <img src="./assets/Professional_Headshot_Edited.png" alt="Felix Hallmann profile picture">
+            <picture>
+                <source srcset="./assets/Professional_Headshot_Edited.webp" type="image/webp">
+                <img src="./assets/Professional_Headshot_Edited_compressed.png" alt="Felix Hallmann profile picture" loading="eager" width="800" height="800">
+            </picture>
         </div>
         <div class="section__text">
             <p class="section__text__p1">Hello I'm</p>
             <h1 class="title">Felix Hallmann</h1>
             <p class="section__text__p2">Software Engineer</p>
             <div class="btn-container">
-                <button class="btn btn-color-2" onclick="window.open('./assets/MASTER_HallmannFelix_Resume (1).pdf')">Download Resume</button>
-                <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+                <a href="./assets/MASTER_HallmannFelix_Resume (1).pdf" class="btn btn-color-2" target="_blank" rel="noopener noreferrer">Download Resume</a>
+                <a href="#contact" class="btn btn-color-1">Contact Info</a>
             </div>
             <div id="socials-container">
-                <img src="./assets/linkedin.png" alt="My LinkedIn Profile" class="icon" onclick="location.href='https://linkedin.com/in/felix-hallmann-344124213'">
-                <img src="./assets/github.png" alt="My Github Profile" class="icon" onclick="location.href='https://github.com/FelixHAUD'">
+                <a href="https://www.linkedin.com/in/felix-hallmann-344124213" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <img src="./assets/linkedin.png" alt="" class="icon">
+                </a>
+                <a href="https://github.com/FelixHAUD" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                    <img src="./assets/github.png" alt="" class="icon">
+                </a>
             </div>
         </div>
     </section>
     <section id="about">
         <p class="section__text__p1">Get To Know More</p>
-        <h1 class="title">About Me</h1>
+        <h2 class="title">About Me</h2>
         <div class="section-container">
             <div class="section__pic-container">
-                <img src="./assets/image000000.jpg" alt="Profile Picture" class="about-pic">
+                <picture>
+                    <source srcset="./assets/image000000.webp" type="image/webp">
+                    <img src="./assets/image000000.jpg" alt="Felix Hallmann casual photo" class="about-pic" loading="lazy" width="400" height="400">
+                </picture>
             </div>
             <div class="about-details-container">
                 <div class="about-containers">
                     <div class="details-container">
-                        <img src="./assets/experience.png" alt="experience icon" class="icon">
+                        <img src="./assets/experience.png" alt="" class="icon" role="presentation">
                         <h3>Experience</h3>
-                        <p>SWE Intern @ Microsoft <br /> (2x, Returning 2026)</p>
+                        <p>SWE Intern @ Microsoft <br> (2x, Returning 2026)</p>
                     </div>
                     <div class="details-container">
-                        <img src="./assets/education.png" alt="education icon" class="icon">
+                        <img src="./assets/education.png" alt="" class="icon" role="presentation">
                         <h3>Education</h3>
-                        <p>B.S. Business Information Management <br /> Minor in Statistics | UC Irvine</p>
+                        <p>B.S. Business Information Management <br> Minor in Statistics | UC Irvine</p>
                     </div>
                 </div>
                 <div class="text-container">
-                    <p>I’m Felix Hallmann, a student at UC Irvine studying Business Information Management with a minor in Statistics. I’ve interned twice at Microsoft as a Backend / Applied AI Software Engineer and am returning for a third internship in 2026. My work spans anomaly-detection AI systems, multi-agent orchestration for autonomous trading, and full-stack web applications. I’m driven by large system design, AI automation, and building tools that solve real problems -- from search engines that index thousands of pages in seconds, to AI study assistants powered by AWS, to business platforms that streamline client outreach.</p>
+                    <p>I'm Felix Hallmann, a student at UC Irvine studying Business Information Management with a minor in Statistics. I've interned twice at Microsoft as a Backend / Applied AI Software Engineer and am returning for a third internship in 2026. My work spans anomaly-detection AI systems, multi-agent orchestration for autonomous trading, and full-stack web applications. I'm driven by large system design, AI automation, and building tools that solve real problems -- from search engines that index thousands of pages in seconds, to AI study assistants powered by AWS, to business platforms that streamline client outreach.</p>
                 </div>
             </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#experience'">
+        <a href="#skills" class="icon arrow" aria-label="Go to Skills section">
+            <img src="./assets/arrow.png" alt="" loading="lazy">
+        </a>
     </section>
-    <section id="experience">
+    <section id="skills">
         <p class="section__text__p1">Explore My</p>
-        <h1 class="title">Skills</h1>
+        <h2 class="title">Skills</h2>
         <div class="experience-details-container">
             <div class="about-containers">
                 <div class="details-container">
-                    <h2 class="experience-sub-title">Languages</h2>
+                    <h3 class="experience-sub-title">Languages</h3>
                     <div class="article-container skills-list">
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Python</h3>
+                                <h4>Python</h4>
                                 <p>Experienced</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Java</h3>
+                                <h4>Java</h4>
                                 <p>Experienced</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>C++</h3>
+                                <h4>C++</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>C#</h3>
+                                <h4>C#</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>JavaScript</h3>
+                                <h4>JavaScript</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>TypeScript</h3>
+                                <h4>TypeScript</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>SQL</h3>
+                                <h4>SQL</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Bash</h3>
+                                <h4>Bash</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                     </div>
                 </div>
                 <div class="details-container">
-                    <h2 class="experience-sub-title">Frameworks & Libraries</h2>
+                    <h3 class="experience-sub-title">Frameworks & Libraries</h3>
                     <div class="article-container skills-list">
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>React</h3>
+                                <h4>React</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>FastAPI</h3>
+                                <h4>FastAPI</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>NumPy / pandas</h3>
+                                <h4>NumPy / pandas</h4>
                                 <p>Experienced</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>scikit-learn</h3>
+                                <h4>scikit-learn</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>NLTK</h3>
+                                <h4>NLTK</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>LangGraph</h3>
+                                <h4>LangGraph</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                     </div>
                 </div>
                 <div class="details-container">
-                    <h2 class="experience-sub-title">Cloud & Tools</h2>
+                    <h3 class="experience-sub-title">Cloud & Tools</h3>
                     <div class="article-container skills-list">
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>AWS</h3>
+                                <h4>AWS</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Azure</h3>
+                                <h4>Azure</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Google Cloud</h3>
+                                <h4>Google Cloud</h4>
                                 <p>Basic</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>Git</h3>
+                                <h4>Git</h4>
                                 <p>Experienced</p>
                             </div>
                         </article>
                         <article>
-                            <img src="./assets/checkmark.png" alt="Experience Icon" class="icon">
+                            <img src="./assets/checkmark.png" alt="" class="icon" role="presentation">
                             <div>
-                                <h3>.NET</h3>
+                                <h4>.NET</h4>
                                 <p>Intermediate</p>
                             </div>
                         </article>
@@ -242,115 +285,120 @@
                 </div>
             </div>
         </div>
-        <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'">
+        <a href="#projects" class="icon arrow" aria-label="Go to Projects section">
+            <img src="./assets/arrow.png" alt="" loading="lazy">
+        </a>
     </section>
     <section id="projects">
         <p class="section__text__p1">Browse My Recent</p>
-      <h1 class="title">Projects</h1>
-      <div class="experience-details-container">
-        <div class="about-containers projects-grid">
-          <!-- Hallschaer Consulting Co -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">Hallschaer Consulting Co</h2>
-              <p class="project-description">Business consulting website for my personal firm. Features a landing page connected to Calendly for scheduling, designed to collect and manage client outreach.</p>
-              <span class="project-language">Private</span>
+        <h2 class="title">Projects</h2>
+        <div class="experience-details-container">
+            <div class="about-containers projects-grid">
+                <!-- Hallschaer Consulting Co -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">Hallschaer Consulting Co</h3>
+                        <p class="project-description">Business consulting website for my personal firm. Features a landing page connected to Calendly for scheduling, designed to collect and manage client outreach.</p>
+                        <span class="project-language">Private</span>
+                    </div>
+                </div>
+                <!-- Polybot -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">Polybot</h3>
+                        <p class="project-description">Multi-agent orchestration system for autonomous BTC trading. Continuously generates new strategies as edges fade out.</p>
+                        <span class="project-language">Private</span>
+                    </div>
+                </div>
+                <!-- E-Commerce EDA -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">E-Commerce EDA</h3>
+                        <p class="project-description">Exploratory data analysis on e-commerce datasets using Jupyter Notebook.</p>
+                        <span class="project-language">Jupyter Notebook</span>
+                    </div>
+                    <div class="btn-container">
+                        <a href="https://github.com/FelixHAUD/ecommerce_eda" class="btn btn-color-2 project-btn" target="_blank" rel="noopener noreferrer">Github</a>
+                    </div>
+                </div>
+                <!-- AI Study Assistant -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">AI Study Assistant</h3>
+                        <p class="project-description">AI-powered study assistant built with AWS Amplify Gen 2 and TypeScript.</p>
+                        <span class="project-language">TypeScript</span>
+                    </div>
+                    <div class="btn-container">
+                        <a href="https://github.com/FelixHAUD/ai-study-assistant" class="btn btn-color-2 project-btn" target="_blank" rel="noopener noreferrer">Github</a>
+                    </div>
+                </div>
+                <!-- Search Engine Webcrawler -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">Search Engine Webcrawler</h3>
+                        <p class="project-description">Custom search engine capable of indexing 2,000+ pages in under 2 seconds. Built with Python, Flask, NLTK, and scikit-learn with optimized storage structures.</p>
+                        <span class="project-language">Private</span>
+                    </div>
+                </div>
+                <!-- APR Calculator -->
+                <div class="details-container color-container project-card">
+                    <div class="project-card-content">
+                        <h3 class="experience-sub-title project-title">APR Calculator</h3>
+                        <p class="project-description">Python-based mortgage broker aggregation system that scrapes 15+ lender sites to parse rate sheets and identify optimal interest rates. Reduced manual marketing prep time by 75%.</p>
+                        <span class="project-language">Private</span>
+                    </div>
+                </div>
             </div>
-          </div>
-          <!-- Polybot -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">Polybot</h2>
-              <p class="project-description">Multi-agent orchestration system for autonomous BTC trading. Continuously generates new strategies as edges fade out.</p>
-              <span class="project-language">Private</span>
-            </div>
-          </div>
-          <!-- E-Commerce EDA -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">E-Commerce EDA</h2>
-              <p class="project-description">Exploratory data analysis on e-commerce datasets using Jupyter Notebook.</p>
-              <span class="project-language">Jupyter Notebook</span>
-            </div>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/FelixHAUD/ecommerce_eda'">
-                Github
-              </button>
-            </div>
-          </div>
-          <!-- AI Study Assistant -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">AI Study Assistant</h2>
-              <p class="project-description">AI-powered study assistant built with AWS Amplify Gen 2 and TypeScript.</p>
-              <span class="project-language">TypeScript</span>
-            </div>
-            <div class="btn-container">
-              <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/FelixHAUD/ai-study-assistant'">
-                Github
-              </button>
-            </div>
-          </div>
-          <!-- Search Engine Webcrawler -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">Search Engine Webcrawler</h2>
-              <p class="project-description">Custom search engine capable of indexing 2,000+ pages in under 2 seconds. Built with Python, Flask, NLTK, and scikit-learn with optimized storage structures.</p>
-              <span class="project-language">Private</span>
-            </div>
-          </div>
-          <!-- APR Calculator -->
-          <div class="details-container color-container project-card">
-            <div class="project-card-content">
-              <h2 class="experience-sub-title project-title">APR Calculator</h2>
-              <p class="project-description">Python-based mortgage broker aggregation system that scrapes 15+ lender sites to parse rate sheets and identify optimal interest rates. Reduced manual marketing prep time by 75%.</p>
-              <span class="project-language">Private</span>
-            </div>
-          </div>
         </div>
-      </div>
-      <img
-        src="./assets/arrow.png"
-        alt="Arrow icon"
-        class="icon arrow"
-        onclick="location.href='./#contact'"
-      />
+        <a href="#contact" class="icon arrow" aria-label="Go to Contact section">
+            <img src="./assets/arrow.png" alt="" loading="lazy">
+        </a>
     </section>
     <section id="contact">
         <p class="section__text__p1">Get in Touch</p>
-        <h1 class="title">Contact Me</h1>
+        <h2 class="title">Contact Me</h2>
         <div class="contact-info-upper-container">
-          <div class="contact-info-container">
-            <img
-              src="./assets/email.png"
-              alt="Email icon"
-              class="icon contact-icon email-icon"
-            />
-            <p><a href="mailto:felixhallmann557@gmail.com">felixhallmann557@gmail.com</a></p>
-          </div>
-          <div class="contact-info-container">
-            <img
-              src="./assets/linkedin.png"
-              alt="LinkedIn icon"
-              class="icon contact-icon"
-            />
-            <p><a href="https://www.linkedin.com/in/felix-hallmann-344124213">LinkedIn</a></p>
-          </div>
+            <div class="contact-info-container">
+                <img src="./assets/email.png" alt="" class="icon contact-icon email-icon" role="presentation">
+                <p><a href="mailto:felixhallmann557@gmail.com">felixhallmann557@gmail.com</a></p>
+            </div>
+            <div class="contact-info-container">
+                <img src="./assets/linkedin.png" alt="" class="icon contact-icon" role="presentation">
+                <p><a href="https://www.linkedin.com/in/felix-hallmann-344124213" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+            </div>
         </div>
-      </section>
-      <footer>
-        <nav>
-          <div class="nav-links-container">
-            <ul class="nav-links">
-              <li><a href="#about">About</a></li>
-              <li><a href="#experience">Experience</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </div>
+        <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
+            <p class="hidden" aria-hidden="true"><label>Don't fill this out: <input name="bot-field"></label></p>
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-color-1">Send Message</button>
+        </form>
+    </section>
+    </main>
+    <footer>
+        <nav aria-label="Footer navigation">
+            <div class="nav-links-container">
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
         </nav>
         <p>Copyright &#169; 2026 Felix Hallmann. All Rights Reserved.</p>
-      </footer>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>

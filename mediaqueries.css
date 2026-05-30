@@ -19,7 +19,7 @@
     #hamburger-nav {
       display: flex;
     }
-    #experience,
+    #skills,
     .experience-details-container {
       margin-top: 2rem;
     }
@@ -54,7 +54,7 @@
     }
     #contact,
     footer {
-      height: 40vh;
+      height: auto;
     }
     #profile {
       height: 83vh;
@@ -103,5 +103,17 @@
     }
     .text-container {
       text-align: justify;
+    }
+    .contact-form {
+      padding: 0 1rem;
+    }
+  }
+
+  @media screen and (min-width: 601px) and (max-width: 1200px) {
+    .projects-grid {
+      justify-content: center;
+    }
+    .project-card {
+      flex: 0 1 45%;
     }
   }
