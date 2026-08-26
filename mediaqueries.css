@@ -42,10 +42,6 @@
       height: 275px;
       margin: 0 auto 2rem;
     }
-    #about .section__pic-container {
-      width: 375px;
-      height: 325px;
-    }
     .about-containers {
       margin-top: 0;
     }
@@ -98,10 +94,6 @@
       width: auto;
       height: 46vw;
       justify-content: center;
-    }
-    #about .section__pic-container {
-      width: auto;
-      height: 46vw;
     }
     .section__text__p2 {
       font-size: 1.25rem;
