@@ -42,12 +42,8 @@
       height: 275px;
       margin: 0 auto 2rem;
     }
-    #profile .section__pic-container {
-      width: 340px;
-      height: 275px;
-    }
     #about .section__pic-container {
-      width: 325px;
+      width: 375px;
       height: 325px;
     }
     .about-containers {
@@ -102,10 +98,6 @@
       width: auto;
       height: 46vw;
       justify-content: center;
-    }
-    #profile .section__pic-container {
-      width: auto;
-      height: 46vw;
     }
     #about .section__pic-container {
       width: auto;

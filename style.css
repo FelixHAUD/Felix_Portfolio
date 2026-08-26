@@ -223,13 +223,8 @@ section {
   border: 3px solid var(--color-accent);
 }
 
-#profile .section__pic-container {
-  width: 500px;
-  height: 400px;
-}
-
 #about .section__pic-container {
-  width: 500px;
+  width: 600px;
   height: 500px;
 }
 
