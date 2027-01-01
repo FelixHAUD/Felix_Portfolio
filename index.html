@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Felix Hallmann | Software Engineer</title>
     <meta name="description" content="Felix Hallmann, software engineer. 2x Microsoft SWE intern. Eleven projects, each shown in a short video.">
     <link rel="canonical" href="https://felix-hallmann.netlify.app/">
@@ -30,7 +30,7 @@
 <body>
     <a href="#work" class="skip">Skip to projects</a>
     <header class="top">
-        <a href="#" class="name">Felix Hallmann</a>
+        <a href="#" class="name"><img src="assets/Professional_Headshot_Edited.webp" alt="" width="42" height="42">Felix Hallmann</a>
         <nav aria-label="Main">
             <a href="#work">Projects</a>
             <a href="#about">About</a>
@@ -39,13 +39,29 @@
     </header>
     <main>
         <section class="intro">
-            <h1>I build software. Here it is in short videos.</h1>
-            <div class="who">
-                <img src="assets/Professional_Headshot_Edited.webp" alt="Felix Hallmann" width="96" height="96">
-                <p>Software engineer, 2x intern at Microsoft. I co-run Ripprz and build the software behind it.</p>
+            <div class="bio">
+                <h1>Software<br><em>engineer</em><span>.</span></h1>
+                <p>2x Microsoft SWE intern. I co-run Ripprz and build the software behind it.</p>
+                <a class="resume" href="assets/HallmannFelix_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">&#8599;</span></a>
+            </div>
+            <div class="screen">
+                <div class="reel" aria-hidden="true">
+                    <div class="film">
+                        <img src="posters/eda.webp" alt="">
+                        <img src="posters/nutrilife.webp" alt="">
+                        <img src="posters/rangebot.webp" alt="">
+                    </div>
+                    <div class="film">
+                        <img src="posters/secretary.webp" alt="">
+                        <img src="posters/search.webp" alt="">
+                        <img src="posters/ripprz.webp" alt="">
+                    </div>
+                </div>
+                <button hidden type="button" id="motion" aria-label="Pause filmstrip"></button>
             </div>
         </section>
-        <section id="work" aria-label="Projects">
+        <section id="work" aria-labelledby="projects-title">
+            <div class="heading"><h2 id="projects-title">Projects</h2><span>11 short videos</span></div>
             <ul class="projects">
             <li class="project lead" id="ripprz">
                 <a class="poster" href="videos/ripprz.mp4" data-id="ripprz" data-name="Ripprz" aria-label="Watch the Ripprz video, 30 seconds">
