@@ -161,3 +161,6 @@ body:has(dialog[open]) { overflow: hidden; }
     .resume:hover span { transform: translate(2px,-2px); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } #motion { display: none; } }
+
+/* Keeps near-black posters visible against the page. */
+.poster::after { content: ""; position: absolute; inset: 0; border: 1px solid rgba(255, 255, 255, .16); border-radius: inherit; pointer-events: none; }
