@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Felix Hallmann | Software Engineer</title>
     <meta name="description" content="Felix Hallmann, software engineer. 2x Microsoft SWE intern. Eleven projects, each shown in a short video.">
     <link rel="canonical" href="https://felix-hallmann.netlify.app/">
@@ -30,22 +30,67 @@
 <body>
     <a href="#work" class="skip">Skip to projects</a>
     <header class="top">
-        <a href="#" class="name">Felix Hallmann</a>
+        <a href="#" class="name"><img src="assets/Professional_Headshot_Edited.webp" alt="" width="44" height="44">Felix Hallmann</a>
         <nav aria-label="Main">
             <a href="#work">Projects</a>
             <a href="#about">About</a>
             <a href="#contact">Contact</a>
+            <a class="resume" href="assets/HallmannFelix_Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">&#8599;</span></a>
         </nav>
     </header>
     <main>
         <section class="intro">
-            <h1>I build software. Here it is in short videos.</h1>
-            <div class="who">
-                <img src="assets/Professional_Headshot_Edited.webp" alt="Felix Hallmann" width="96" height="96">
-                <p>Software engineer, 2x intern at Microsoft. I co-run Ripprz and build the software behind it.</p>
+            <div>
+                <h1>Software<br><i>Engineer<span>.</span></i></h1>
+                <p>I interned twice at Microsoft. I co-run Ripprz and build the software behind it.</p>
             </div>
+            <svg class="deck" viewBox="0 0 510 340" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+                <defs>
+                    <g id="card">
+                        <rect x="5" y="7" width="172" height="232" rx="13" fill="currentColor"/>
+                        <rect width="172" height="232" rx="13"/>
+                    </g>
+                    <path id="spark" d="M0 -15Q1 -1 13 0Q1 1 0 15Q-1 1 -13 0Q-1 -1 0 -15Z" fill="currentColor"/>
+                </defs>
+                <g transform="translate(168 56)">
+                    <g class="chart">
+                        <use href="#card" fill="#70c5b1"/>
+                        <path d="M17 25h22m-22 7h14M18 75h135M18 155h135" stroke-dasharray="5 6"/>
+                        <path d="M14 142l36 -48 25 34 43 -66 28 32" stroke-width="9"/>
+                        <circle cx="50" cy="94" r="9" fill="#fffaf0"/>
+                        <circle cx="75" cy="128" r="9" fill="#fffaf0"/>
+                        <path d="M19 206v-20m10 20v-12m10 12v-31m10 31v-24m10 24v-10" stroke-width="6"/>
+                    </g>
+                    <g class="search">
+                        <use href="#card" fill="#ffcf49"/>
+                        <path d="M127 22h26m-17 8h17M26 193h120m-56 10h56"/>
+                        <g stroke-width="11">
+                            <path d="M106 125l33 33"/>
+                            <circle cx="79" cy="98" r="39" fill="#fffaf0"/>
+                        </g>
+                        <path d="M57 99q0 -16 16 -21" stroke-width="5"/>
+                    </g>
+                    <g class="ace">
+                        <use href="#card" fill="#ff5736"/>
+                        <rect x="10" y="10" width="152" height="212" rx="6" stroke-width="1.5"/>
+                        <use href="#spark" x="28" y="32"/>
+                        <use href="#spark" x="144" y="200"/>
+                        <g class="star">
+                            <path fill="currentColor" d="M90 45L106 100L155 121L106 138L88 198L71 139L22 119L72 101Z"/>
+                            <path fill="#fffaf0" d="M86 37L102 94L151 115L102 132L84 192L67 133L18 113L68 95Z"/>
+                            <path d="M78 108v12m14 -12v12" stroke-width="5"/>
+                        </g>
+                    </g>
+                </g>
+                <g class="rays">
+                    <path d="M76 61l-16 -10m30 -3l-8 -20M424 48l8 -20m6 34l18 -11" stroke-width="5"/>
+                    <use href="#spark" x="47" y="284"/>
+                    <use href="#spark" x="471" y="246"/>
+                </g>
+            </svg>
         </section>
         <section id="work" aria-label="Projects">
+            <div class="heading"><h2>Projects</h2><p>11 short videos</p></div>
             <ul class="projects">
             <li class="project lead" id="ripprz">
                 <a class="poster" href="videos/ripprz.mp4" data-id="ripprz" data-name="Ripprz" aria-label="Watch the Ripprz video, 30 seconds">
@@ -188,7 +233,10 @@
             </p>
         </section>
     </main>
-    <footer>&copy; 2026 Felix Hallmann. Video narration is computer generated.</footer>
+    <footer>
+        <nav aria-label="Footer"><a href="#work">Projects</a><a href="#about">About</a><a href="#">Back to top</a></nav>
+        &copy; 2026 Felix Hallmann. Video narration is computer generated.
+    </footer>
     <dialog id="player" aria-labelledby="player-title">
         <div class="player-bar"><h2 id="player-title"></h2><button type="button" id="next">Next</button><button type="button" id="close">Close</button></div>
         <video controls playsinline preload="metadata"></video>
